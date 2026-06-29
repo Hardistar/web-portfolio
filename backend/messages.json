@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "hardy",
+    "email": "hjeff6294@gmail.com",
+    "subject": "work",
+    "message": "can I hire you",
+    "timestamp": "2026-06-29T08:05:22.515365",
+    "read": false
+  },
+  {
+    "id": 2,
+    "name": "hardy",
+    "email": "hjeff6294@gmail.com",
+    "subject": "work",
+    "message": "good",
+    "timestamp": "2026-06-29T08:55:20.563846",
+    "read": false
+  }
+]
